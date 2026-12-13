@@ -1,11 +1,10 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="ENIGMA: cybersecurity and digital forensics student, penetration testing">
+  <img src="assets/header.svg" width="100%" alt="ENIGMA">
 </p>
 
 ### `$ whoami`
 
-Cybersecurity & Digital Forensics student, focused on penetration testing.  
-I'd rather understand what a tool does underneath than just run it.
+Cybersecurity student, usually found in a terminal. Most of my time goes into my home lab, CTFs and Linux, and I'm slowly working my way down to how things work under the hood.
 
 ### `$ cat now.txt`
 
@@ -13,18 +12,4 @@ I'd rather understand what a tool does underneath than just run it.
 
 ### `$ ls ~/toolbox`
 
-<img src="assets/toolbox.svg" width="100%" alt="Toolbox: Python, Bash, PowerShell. Also C, SQL, HTML, CSS, JavaScript, PHP">
-
-### `$ ./decrypt_me`
-
-```text
-TZUIT EYMXZ ZUSXZ GIGJS
-```
-
-<details>
-<summary>machine settings</summary>
-<br>
-
-Enigma I · reflector UKW-B · rotors I II III · rings A A A · start S Y N · no plugboard
-
-</details>
+<img src="assets/toolbox.svg" width="100%" alt="Toolbox: Python, Bash, C. Also SQL, HTML, CSS, JavaScript, PHP">
